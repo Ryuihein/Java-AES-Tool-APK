@@ -2,6 +2,9 @@
 
 Heya ! Rookie Dev here 
 
-This is my First apk built & compiled using Sketchware <3 
-I had used Gemini for debug & code tho ... 
+this apk still has shitty UI >.< 
+I'm working on this very basic APK atill... 
+
+This is my First apk built & compiled using Sketchware for Java project <3 
+I had used Gemini for debug & code tho  
 feel free to download & use :) 
