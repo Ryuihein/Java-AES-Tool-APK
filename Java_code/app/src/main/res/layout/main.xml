@@ -1,0 +1,82 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/linear1"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:padding="8dp"
+		android:orientation="vertical">
+		<TextView
+			android:id="@+id/display_1"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:text="AES Encryption Tool With Java APK"
+			android:textSize="32sp" />
+		<Button
+			android:id="@+id/browser_data_file"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:text="Browser Data File"
+			android:textSize="32sp" />
+		<EditText
+			android:id="@+id/data_input"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:text="Enter Text"
+			android:textSize="30sp"
+			android:hint="Edit Text" />
+		<EditText
+			android:id="@+id/key_input"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:padding="8dp"
+			android:text="Enter Key"
+			android:textSize="30sp"
+			android:hint="Edit Text"
+			android:inputType="numberSigned" />
+		<LinearLayout
+			android:id="@+id/linear2"
+			android:layout_width="match_parent"
+			android:layout_height="128dp"
+			android:padding="8dp"
+			android:orientation="horizontal">
+			<Button
+				android:id="@+id/encode_button"
+				android:layout_width="250dp"
+				android:layout_height="match_parent"
+				android:padding="8dp"
+				android:text="Encode"
+				android:textSize="36sp" />
+			<Button
+				android:id="@+id/decode_button"
+				android:layout_width="250dp"
+				android:layout_height="match_parent"
+				android:padding="8dp"
+				android:text="Decode"
+				android:textSize="36sp" />
+		</LinearLayout>
+		<EditText
+			android:id="@+id/output"
+			android:layout_width="match_parent"
+			android:layout_height="512dp"
+			android:padding="8dp"
+			android:text="Output: Decoded / Encoded"
+			android:textSize="32sp"
+			android:hint="Edit Text" />
+		<Button
+			android:id="@+id/save_file"
+			android:layout_width="match_parent"
+			android:layout_height="150dp"
+			android:padding="8dp"
+			android:text="Save File"
+			android:textSize="40sp" />
+	</LinearLayout>
+</LinearLayout>
